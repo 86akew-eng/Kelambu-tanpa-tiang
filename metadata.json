@@ -1,0 +1,6 @@
+{
+  "name": "Tokoserbaada — Kelambu Kotak Modern Jumbo",
+  "description": "Halaman penawaran resmi Kelambu Kotak Modern Size Jumbo 200 x 200 x 180 cm dengan varian Kuromi Ungu (KLK-200), Doraemon Biru (KLD-200), dan Hello Kitty (KLH1-200).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
